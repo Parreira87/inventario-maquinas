@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "inventario-maquinas"
+version = "1.0.0"
+description = "Inventário de computadores com alertas de sistema sem suporte, disco cheio e pouca memória."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Adriano Parreira Batista" }]
+keywords = ["inventory", "it-asset-management", "sysadmin", "windows", "linux"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.11"]
+
+[project.scripts]
+inventario-maquinas = "inventario.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/inventario"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+strict = true
+files = ["src"]
+mypy_path = "src"

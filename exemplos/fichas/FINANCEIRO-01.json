@@ -1,0 +1,23 @@
+{
+  "nome": "FINANCEIRO-01",
+  "sistema": "Microsoft Windows 11 Pro",
+  "versao": "10.0.26100",
+  "arquitetura": "AMD64",
+  "processador": "Intel Core i5-12400",
+  "nucleos": 12,
+  "memoria_gb": 15.7,
+  "fabricante": "Exemplo Computadores",
+  "modelo": "Desk 300",
+  "serie": "EX-0001",
+  "ips": [
+    "192.168.10.21"
+  ],
+  "coletado_em": "2026-12-20T12:00:00+00:00",
+  "discos": [
+    {
+      "ponto": "C:",
+      "total_gb": 476.0,
+      "livre_gb": 301.5
+    }
+  ]
+}

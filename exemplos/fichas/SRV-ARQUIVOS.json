@@ -1,0 +1,28 @@
+{
+  "nome": "SRV-ARQUIVOS",
+  "sistema": "Ubuntu 24.04.3 LTS",
+  "versao": "6.8.0-85-generic",
+  "arquitetura": "AMD64",
+  "processador": "Intel Xeon E-2224",
+  "nucleos": 4,
+  "memoria_gb": 31.2,
+  "fabricante": "Exemplo Servidores",
+  "modelo": "Rack 10",
+  "serie": "EX-0004",
+  "ips": [
+    "192.168.10.5"
+  ],
+  "coletado_em": "2026-12-20T12:00:00+00:00",
+  "discos": [
+    {
+      "ponto": "/",
+      "total_gb": 97.9,
+      "livre_gb": 61.0
+    },
+    {
+      "ponto": "/dados",
+      "total_gb": 3666.0,
+      "livre_gb": 257.0
+    }
+  ]
+}

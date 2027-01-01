@@ -1,0 +1,28 @@
+{
+  "nome": "ESTOQUE-02",
+  "sistema": "Microsoft Windows 11 Pro",
+  "versao": "10.0.26100",
+  "arquitetura": "AMD64",
+  "processador": "AMD Ryzen 5 5600G",
+  "nucleos": 12,
+  "memoria_gb": 7.8,
+  "fabricante": "Exemplo Computadores",
+  "modelo": "Desk 200",
+  "serie": "EX-0003",
+  "ips": [
+    "192.168.10.48"
+  ],
+  "coletado_em": "2026-12-20T12:00:00+00:00",
+  "discos": [
+    {
+      "ponto": "C:",
+      "total_gb": 237.0,
+      "livre_gb": 96.4
+    },
+    {
+      "ponto": "D:",
+      "total_gb": 931.5,
+      "livre_gb": 702.0
+    }
+  ]
+}
